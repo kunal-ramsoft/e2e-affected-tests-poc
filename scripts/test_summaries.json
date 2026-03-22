@@ -1,0 +1,7 @@
+{
+  "User/disableLoginEmail.spec.js": "Checks that the Practitioner user \"Login Email\" field is disabled (and shows a security tooltip) when the PractitionerRole contains an Auth0UserID extension, otherwise it's editable; iterates up to 5 practitioners and uses API responses to determine expected state.",
+  "WorklistSelection/worklistSelection.spec.js": "Verifies multi-row selection in the worklist: Ctrl+click to select multiple items and Shift-based range selection via mouse drag. Asserts selected rows receive the selected state/class.",
+  "ImageViewerAdjustmentTools/windowLevelTool.spec.js": "E2E test for the image viewer's Window/Level tool: selects W/L, performs horizontal drags to change window width and vertical drags to change window center, and asserts WW/WC updates.",
+  "PatientInformation/patientAlert.spec.js": "E2E tests for Patient Alerts: covers creating, updating, and deleting alerts on the Patient Alert page, verifying form previews, date ranges, UI display, and corresponding POST/PUT API interactions.",
+  "WorklistAppointment/appointment.spec.js": "Creates and updates a scheduler appointment (create, set status to Confirmed, toggle ASAP priority).  \nVerifies sync of appointment changes with the worklist grid and underlying FHIR resources (ServiceRequest/ImagingStudy) and that a MirthOutbound task is created."
+}
